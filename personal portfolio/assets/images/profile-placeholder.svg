@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="40" x2="630" y2="770" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAE3D8"/><stop offset=".55" stop-color="#D8D0C4"/><stop offset="1" stop-color="#A69A88"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="148" y1="168" x2="465" y2="568" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F2EB"/><stop offset=".54" stop-color="#A69A88"/><stop offset="1" stop-color="#756E64"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(0 338 -338 0 335 330)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#756E64" stop-opacity=".18"/><stop offset="1" stop-color="#756E64" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h660v800H0z"/>
+  <path fill="url(#light)" d="M0 0h660v800H0z"/>
+  <circle cx="331" cy="347" r="190" stroke="#fff" stroke-opacity=".14"/>
+  <circle cx="331" cy="347" r="150" stroke="#756E64" stroke-opacity=".3" transform="rotate(-28 331 347)"/>
+  <path d="M121 347c102-84 313-84 420 0-107 84-318 84-420 0Z" stroke="#fff" stroke-opacity=".13"/>
+  <circle cx="331" cy="347" r="93" fill="url(#orb)" fill-opacity=".86"/>
+  <circle cx="331" cy="347" r="65" fill="#756E64" fill-opacity=".45"/>
+  <path d="M294 333c21-36 64-45 94-18M299 364c19 20 47 27 73 15" stroke="#fff" stroke-linecap="round" stroke-opacity=".75" stroke-width="2"/>
+  <circle cx="188" cy="218" r="5" fill="#756E64"/>
+  <circle cx="490" cy="466" r="4" fill="#756E64" fill-opacity=".7"/>
+  <path d="M88 643h484" stroke="#fff" stroke-opacity=".12"/>
+  <text x="330" y="689" fill="#25231F" fill-opacity=".72" font-family="monospace" font-size="13" letter-spacing="4" text-anchor="middle">ADD YOUR PROFILE PHOTO</text>
+</svg>

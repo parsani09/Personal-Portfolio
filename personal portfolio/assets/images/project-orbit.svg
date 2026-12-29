@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" fill="none">
+  <defs><linearGradient id="a" x1="60" y1="32" x2="660" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#EAE3D8"/><stop offset="1" stop-color="#D8D0C4"/></linearGradient><radialGradient id="b" cx="0" cy="0" r="1" gradientTransform="matrix(0 256 -256 0 453 204)" gradientUnits="userSpaceOnUse"><stop stop-color="#A69A88" stop-opacity=".55"/><stop offset="1" stop-color="#A69A88" stop-opacity="0"/></radialGradient></defs>
+  <path fill="url(#a)" d="M0 0h720v450H0z"/><circle cx="453" cy="204" r="256" fill="url(#b)"/>
+  <path d="M81 78h558M81 102h558" stroke="#fff" stroke-opacity=".15"/>
+  <circle cx="100" cy="90" r="4" fill="#756E64"/><circle cx="116" cy="90" r="4" fill="#756E64" fill-opacity=".55"/><circle cx="132" cy="90" r="4" fill="#756E64" fill-opacity=".25"/>
+  <text x="82" y="174" fill="#25231F" font-family="sans-serif" font-size="42" font-weight="700" letter-spacing="-2">YOUR PROJECT</text><text x="82" y="221" fill="#756E64" font-family="serif" font-size="48" font-style="italic">screenshot here.</text>
+  <path d="M82 252h192" stroke="#756E64"/><text x="82" y="281" fill="#756E64" font-family="monospace" font-size="10" letter-spacing="2">REPLACE WITH YOUR WORK</text>
+  <circle cx="528" cy="256" r="81" fill="#D8D0C4"/><circle cx="528" cy="256" r="54" fill="#A69A88"/><path d="M478 258c24-40 76-46 105-5-29 39-78 44-105 5Z" fill="#756E64"/>
+  <circle cx="468" cy="155" r="3" fill="#fff"/><circle cx="603" cy="335" r="4" fill="#fff" fill-opacity=".6"/>
+</svg>

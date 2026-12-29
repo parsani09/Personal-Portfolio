@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" fill="none">
+  <defs><linearGradient id="a" x1="0" y1="0" x2="720" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#EAE3D8"/><stop offset="1" stop-color="#D8D0C4"/></linearGradient><radialGradient id="b" cx="0" cy="0" r="1" gradientTransform="matrix(0 203 -203 0 542 202)" gradientUnits="userSpaceOnUse"><stop stop-color="#A69A88" stop-opacity=".48"/><stop offset="1" stop-color="#A69A88" stop-opacity="0"/></radialGradient></defs>
+  <path fill="url(#a)" d="M0 0h720v450H0z"/><circle cx="542" cy="202" r="203" fill="url(#b)"/>
+  <path d="M0 367h720" stroke="#756E64" stroke-opacity=".2"/><text x="67" y="92" fill="#756E64" font-family="monospace" font-size="10" letter-spacing="2">EDITABLE PROJECT PLACEHOLDER</text>
+  <text x="64" y="182" fill="#25231F" font-family="sans-serif" font-size="64" font-weight="700" letter-spacing="-5">YOUR WORK</text>
+  <text x="64" y="242" fill="#756E64" font-family="serif" font-size="59" font-style="italic">goes here.</text>
+  <path d="M68 277h164" stroke="#756E64"/><text x="68" y="306" fill="#756E64" font-family="sans-serif" font-size="12">Replace with a real project image.</text>
+  <circle cx="545" cy="220" r="91" stroke="#756E64" stroke-opacity=".74"/><circle cx="545" cy="220" r="60" fill="#A69A88"/><circle cx="545" cy="220" r="26" fill="#D8D0C4"/>
+  <path d="M458 220c47-46 127-46 174 0-47 46-127 46-174 0Z" stroke="#756E64" stroke-opacity=".65"/>
+  <circle cx="463" cy="101" r="5" fill="#756E64"/><circle cx="646" cy="317" r="4" fill="#756E64"/>
+</svg>

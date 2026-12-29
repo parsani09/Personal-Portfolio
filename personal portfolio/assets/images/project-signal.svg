@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" fill="none">
+  <defs><linearGradient id="a" x1="25" y1="12" x2="684" y2="447" gradientUnits="userSpaceOnUse"><stop stop-color="#EAE3D8"/><stop offset="1" stop-color="#D8D0C4"/></linearGradient><linearGradient id="b" x1="95" y1="334" x2="600" y2="146" gradientUnits="userSpaceOnUse"><stop stop-color="#756E64"/><stop offset="1" stop-color="#A69A88"/></linearGradient></defs>
+  <path fill="url(#a)" d="M0 0h720v450H0z"/><rect x="62" y="60" width="596" height="331" rx="12" fill="#F6F2EB" fill-opacity=".82" stroke="#756E64" stroke-opacity=".28"/>
+  <path d="M62 111h596" stroke="#756E64" stroke-opacity=".2"/><circle cx="87" cy="86" r="4" fill="#756E64"/><circle cx="103" cy="86" r="4" fill="#756E64" fill-opacity=".45"/>
+  <text x="91" y="147" fill="#25231F" font-family="sans-serif" font-size="17" font-weight="600">YOUR PROJECT</text>
+  <text x="91" y="171" fill="#756E64" font-family="monospace" font-size="9" letter-spacing="1">REPLACE WITH YOUR SCREENSHOT</text>
+  <path d="M101 318h520M101 276h520M101 234h520M101 192h520" stroke="#756E64" stroke-opacity=".13" stroke-dasharray="3 6"/>
+  <path d="m104 299 67-31 69 13 75-59 67 30 67-69 69 28 63-44" stroke="url(#b)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="449" cy="213" r="6" fill="#A69A88" stroke="#756E64" stroke-width="2"/><rect x="498" y="129" width="118" height="46" rx="5" fill="#EAE3D8" stroke="#756E64" stroke-opacity=".25"/>
+  <text x="512" y="147" fill="#756E64" font-family="monospace" font-size="8">ADD YOUR DETAILS</text><text x="512" y="164" fill="#25231F" font-family="sans-serif" font-size="14" font-weight="700">PROJECT</text>
+</svg>
