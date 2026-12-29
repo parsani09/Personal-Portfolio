@@ -6,11 +6,9 @@ This portfolio represents my development journey, technical skills, projects and
 
 ## 🌐 Live Demo
 
-**Live Website:** [Add Your Live Website Link]
+**Live Website:** [https://irsadportfolio.netlify.app/]
 
-## 📸 Preview
 
-![Portfolio Preview](assets/images/portfolio-preview.png)
 
 ## ✨ Features
 
